@@ -1,0 +1,10 @@
+JDBC = Java database Connectivity.
+
+--> It is an API that helps to connect java application with the DB. we use JDBC API.
+--> Steps for DB Connection in Jdbc:-
+    1.Load and Register the Driver ( class.forName() ,  com.mysql.cj.jdbc.Driver )
+    2.establish the connection  ( DriverManager.getConnection() , url, username , password )
+    3.create Statement(callable , prepared , statement)
+    4.execute SQL statement/query ( executeQuery() , executeUpdate() )
+    5.process the result ( ResultSet )
+    6.close the connection ( connection.close() )
